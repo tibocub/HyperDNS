@@ -5,7 +5,7 @@ Two layers.
 ## `src/`: the library
 
 A protocol layer over a caller-given `hypergraph/next` instance. No dependencies, no networking, no lifecycle: the
-caller opens, connects and closes hypergraph. Runs on Node and Bare (HyperBrowser uses it on Bare).
+caller opens, connects and closes hypergraph. Runs on Node and Bare (Hyperscape uses it on Bare).
 
 | file | does |
 |---|---|

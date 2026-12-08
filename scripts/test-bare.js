@@ -1,4 +1,4 @@
-// The library's tests (not the shell's) on Bare, where HyperBrowser runs it.
+// The library's tests (not the shell's) on Bare, where Hyperscape runs it.
 // Uses the hypergraph checkout's own `bare`, so this repo needs no copy.
 const { spawnSync } = require('child_process')
 const path = require('path')
